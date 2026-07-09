@@ -3,7 +3,6 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/rtl-text-tools"><img src="https://img.shields.io/npm/v/rtl-text-tools?color=cb0000&label=npm&logo=npm&logoColor=white" alt="npm"></a>
   <a href="https://www.npmjs.com/package/rtl-text-tools"><img src="https://img.shields.io/npm/dt/rtl-text-tools?color=007ec6&label=downloads" alt="downloads"></a>
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/license-MIT-green" alt="license"></a>
 </p>
 
 
@@ -14,7 +13,6 @@
 - 💡 [Use Cases](./Use-Cases)
 - 🖥️ [Browser Compatibility](./Browser-Compatibility)
 - ❓ [FAQ & Troubleshooting](./FAQ-and-Troubleshooting)
-- 🔄 [Changelog](./Changelog)
 
 ### 👨‍💻 Created by
 
