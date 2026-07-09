@@ -8,7 +8,6 @@ The main entry points for text detection, normalization, and all-in-one processi
 
 * **[hasRTL()](./hasRTL)** — Detect if text contains Right-to-Left characters.
 * **[hasHebrew()](./hasHebrew)** — Specifically detect Hebrew characters.
-* **[normalizeDirection()](./normalizeDirection)** — Fix mixed RTL/LTR text readability issues.
 * **[fixRTL()](./fixRTL)** — The main function that applies all RTL text fixes at once.
 
 ## 🔢 Digit Conversion
