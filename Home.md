@@ -1,6 +1,6 @@
 Welcome to the official wiki for **rtl-text-tools** a complete, zero-dependency text processing toolkit for Right-to-Left (RTL) languages like Arabic, Persian, Hebrew, and Urdu. 
 
-Whether you are fixing reversed brackets, converting Latin digits to local numerals, or ensuring plain-text emails render correctly, this library has you covered. It works all the way back to **IE11** with maximum browser compatibility.
+Whether you are fixing reversed brackets, converting Latin digits to local numerals, or ensuring plain-text emails render correctly, this library has you covered. As of v1.3.0 it also ships with a **built-in MCP server** so AI agents (Claude Code, Cursor, VS Code) can call every utility directly.
 
 ## 🚀 The "TL;DR" (Don't be overwhelmed!)
 
@@ -25,6 +25,11 @@ If you want to know more about how the library works, or if you need to solve a 
 ### 👋 "I want to learn the basics"
 Start here to learn how to install the package, understand the basic options, and see a few quick examples.
 👉 **[Getting Started](./Getting-Started)**
+
+
+### 🤖 "I'm using an AI agent"
+Set up the built-in **MCP server** so Claude Code, Cursor, VS Code, or any MCP-compatible client can call all 19 RTL utilities as tools.
+👉 **[MCP Server (AI Agents](./MCP‐Server)**
 
 ### 🔬 "I want to know deeply"
 If you want to use individual utility functions (like just converting digits, or just wrapping text for emails), or you need to know the exact parameters and return types for every function.
