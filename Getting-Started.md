@@ -2,7 +2,7 @@ Welcome to **rtl-text-tools**! This guide will help you install the package and 
 
 ## 📦 Installation
 
-Install the package using your preferred package manager. The library has zero runtime dependencies and works all the way back to IE11.
+Install the package using your preferred package manager. The library has zero runtime dependencies and targets all modern browsers.
 
 ```bash
 # Using npm
@@ -78,3 +78,20 @@ function PriceTag({ price }) {
   );
 }
 ```
+
+## 🤖 Next step: expose these functions to AI agents
+
+If you're building with Claude Code, Cursor, VS Code, or any MCP-compatible client, you can expose **every utility in this library as a tool** with the built-in MCP server:
+
+```json
+{
+  "mcpServers": {
+    "rtl-text-tools": {
+      "command": "npx",
+      "args": ["-y", "rtl-text-tools-mcp"]
+    }
+  }
+}
+```
+
+That's a one-block config change no code changes, no additional dependencies. See **[MCP Server (AI Agents)](./MCP-Server)** for the full tools list and per-client instructions.
